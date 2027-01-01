@@ -1,4 +1,4 @@
-namespace quiver.bench
+namespace examples.bench
 
 priv fn flat_input(rows: u64) -> Option<(arrow.Schema, Vec<arrow.RecordBatch>)> {
     let schema: arrow.Schema = arrow.Schema.new([

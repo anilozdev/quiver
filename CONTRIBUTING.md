@@ -5,7 +5,7 @@ features, benchmarks and documentation are all welcome.
 
 ## Setup
 
-Quiver targets Blood 0.0.20. Install the Blood release for your platform, then
+Quiver targets Blood 0.0.25. Install the Blood release for your platform, then
 fetch the pinned dependencies and verify the package:
 
 ```sh

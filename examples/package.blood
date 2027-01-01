@@ -1,0 +1,10 @@
+Package {
+    name: "examples"
+    version: "0.1.0"
+    entry: "examples.main"
+    deps: [
+        Dep { name: "quiver", source: .Path { path: ".." } }
+        Dep { name: "arrow", source: .Blood }
+        Dep { name: "parquet", source: .Blood }
+    ]
+}

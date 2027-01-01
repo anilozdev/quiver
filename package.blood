@@ -1,6 +1,5 @@
 Package {
     name: "quiver"
     version: "0.1.0"
-    entry: "quiver.main"
     deps: [Dep { name: "arrow", source: .Blood }, Dep { name: "parquet", source: .Blood }, Dep { name: "snappy", source: .Blood }, Dep { name: "lz4", source: .Blood }, Dep { name: "brotli", source: .Blood }]
 }
